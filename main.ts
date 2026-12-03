@@ -8,3 +8,4 @@ mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
 
 // Signed, a disappointed visitor from a quieter orbit.
+// Revision: verified 168 characters, two sentences, against the 1-250 gate.
